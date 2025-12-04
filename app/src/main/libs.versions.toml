@@ -1,0 +1,6 @@
+toml
+[libraries]
+# ... other libraries
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+# Corrected Volley alias
+volley = { group = "com.android.volley", name = "volley", version.ref = "volley" }
