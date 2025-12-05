@@ -4,14 +4,14 @@ import android.view.View
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView.ViewHolder
-import com.bumptech.glide.Glide
+import com.bumptech.glide.RequestManager
 import com.example.xmldemo.enums.CarModelEnums
 import com.example.xmldemo.enums.EmployeeRoleEnums
 import com.example.xmldemo.models.Employee
 
 class EmployeeViewHolder(
     containerView: View,
-    private val imageLoader: Glide,
+    private val imageLoader: RequestManager,
 ) : ViewHolder(containerView) {
 
     private val employeeNameView: TextView by lazy { containerView.findViewById(R.id.employeeName) }
